@@ -1,5 +1,5 @@
 
-Windows Store UX Enhancement Prototype
+# Windows Store UX Enhancement Prototype
 
 Run Instructions:
 1. Open WindowsStoreUX.csproj in Visual Studio 2022
